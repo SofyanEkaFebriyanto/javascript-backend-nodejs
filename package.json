@@ -10,7 +10,7 @@
   "description": "",
   "dependencies": {
     "@arismun/format-rupiah": "^3.0.0",
-    "nodemon": "^3.1.7",
+    "nodemon": "^3.1.14",
     "rupiah-format": "^1.0.0"
   }
 }
